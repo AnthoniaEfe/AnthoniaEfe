@@ -3,9 +3,7 @@
 
 <h3>Currently working on: </h3>
 <p>
-  - RAG systems
-  - LLMs & API-based integrations
-  - Prompt engineering & self-critiquing techniques
+  • RAG systems • LLMs & API-based integrations • Prompt engineering & self-critiquing techniques 
 </p>
 
 <h3>Core interests: </h3>

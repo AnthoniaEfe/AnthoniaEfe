@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anthonia</h1>
-<h2 align="center">Software Engineer --> AI Specialist </h2>
+<h2 align="center"> AI Research Engineer </h2>
 
 <h3>Currently working on: </h3>
 <p>
